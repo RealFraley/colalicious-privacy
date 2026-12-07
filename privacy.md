@@ -1,6 +1,6 @@
 # Soda Scout Privacy Policy
 
-_Effective: October 18, 2026_
+_Effective: October 18, 2026. Updated: December 6, 2026._
 
 Soda Scout helps you find restaurants that serve Coke or Pepsi. This policy explains what information the app uses and why.
 
@@ -35,7 +35,7 @@ Only to run the app: show nearby places, combine answers, display reviews, keep 
 
 ## Keeping and deleting your information
 
-We keep your contributions while your account exists. To delete your account and everything linked to it, email us at [sodascoutapp@gmail.com](mailto:sodascoutapp@gmail.com) from the address you signed in with, and we will delete it within 30 days. If you never signed in, your anonymous account is not linked to any personal details; contact us and we will help remove what you can identify, such as your reviews. Restaurants you added stay in the app, without any link to you.
+We keep your contributions while your account exists. To delete your account and everything linked to it, sign in, open **Settings** in the app and tap **Delete my account**. Your reviews, answers, favourites, suggestions, display name and email are deleted straight away. You can also email us at [sodascoutapp@gmail.com](mailto:sodascoutapp@gmail.com) from the address you signed in with, and we will delete it within 30 days. If you never signed in, your anonymous account is not linked to any personal details; contact us and we will help remove what you can identify, such as your reviews. Restaurants you added stay in the app, without any link to you.
 
 ## Children
 
