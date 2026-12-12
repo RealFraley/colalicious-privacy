@@ -1,6 +1,6 @@
 # Soda Scout Privacy Policy
 
-_Effective: October 18, 2026. Updated: December 6, 2026._
+_Effective: October 18, 2026. Updated: December 11, 2026._
 
 Soda Scout helps you find restaurants that serve Coke or Pepsi. This policy explains what information the app uses and why.
 
@@ -19,7 +19,7 @@ Soda Scout helps you find restaurants that serve Coke or Pepsi. This policy expl
 - restaurants you add or suggest, and corrections you send
 - your display name, if you set one
 
-**On your phone only.** Your drink choice (Coke, Pepsi or both) is saved on your device and is not sent to us.
+**On your phone only.** Your drink choice (Coke, Pepsi or both) and the list of reviewers you block are saved on your device and are not sent to us.
 
 Reviews and display names are shown to other users. Answers and suggestions are combined with other users' to show what a place serves; they are not shown with your name.
 
